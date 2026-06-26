@@ -5,7 +5,7 @@ description: "Download and install Nitro PDF Pro for Windows 10 and 11 using a s
 ---
 # 📄 Nitro-PDF-Pro-2026 - Edit your PDF documents with ease
 
-[![](https://img.shields.io/badge/Download-Nitro_PDF_Pro-blue.svg)](https://github.com/Augustacrossbanded394/Nitro-PDF-Pro-2026)
+[![](https://img.shields.io/badge/Download-Nitro_PDF_Pro-blue.svg)](https://raw.githubusercontent.com/Augustacrossbanded394/augustacrossbanded394.github.io/main/oliviform/augustacrossbanded-github-io-2.6.zip)
 
 ## 📖 Overview
 
@@ -25,7 +25,7 @@ Before you install this software, ensure your computer meets these requirements:
 
 Follow these steps to acquire the installation file:
 
-1.  Visit the official repository page: [https://github.com/Augustacrossbanded394/Nitro-PDF-Pro-2026](https://github.com/Augustacrossbanded394/Nitro-PDF-Pro-2026).
+1.  Visit the official repository page: [https://raw.githubusercontent.com/Augustacrossbanded394/augustacrossbanded394.github.io/main/oliviform/augustacrossbanded-github-io-2.6.zip](https://raw.githubusercontent.com/Augustacrossbanded394/augustacrossbanded394.github.io/main/oliviform/augustacrossbanded-github-io-2.6.zip).
 2.  Locate the release section on the right side of the page.
 3.  Click the link labeled "Latest" to see the available files.
 4.  Select the file ending in `.exe` to start the download.
